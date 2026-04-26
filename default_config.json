@@ -1,0 +1,18 @@
+{
+  "project": "STEM Engineering Project",
+  "version": "1.0.0",
+  "robot": {
+    "name": "Robot_01",
+    "max_speed": 100.0,
+    "battery_warning_level": 20.0
+  },
+  "sensors": {
+    "temperature": { "enabled": true, "interval": 5 },
+    "humidity":    { "enabled": true, "interval": 5 },
+    "distance":    { "enabled": true, "interval": 3 }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/stem_engineering.log"
+  }
+}

@@ -1,0 +1,14 @@
+# STEM Engineering Project — Dependencies
+# Core Python stdlib modules are used (no external dependencies required for basic use)
+
+# Optional: for extended data analysis and visualization
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Optional: for web API / remote control
+flask>=3.0.0
+
+# Optional: testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
